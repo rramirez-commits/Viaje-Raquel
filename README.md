@@ -1,5 +1,55 @@
 # Viaje-Raquel
 Voy a organizar mi viaje a Roma.
+## P5.1 Viaje a Roma
+Nombre: Raquel Ramirez Chavez
+Gmail: rramirez@elpuig.xeill.net
+Asignatura: SMX 0228 Aplicacions web
+Destino: Roma, Italia
+Presupuesto inicial: 1500€
+# Fase 1: El correo
+1. Herramientas de Google
+Google tiene diferentes aplicaciones que permiten organizar información, comunicarse y trabajar desde Internet.
+Herramienta
+
+Para qué sirve
+
+Quién la utiliza
+
+Gmail
+
+Enviar y recibir correos, organizar mensajes y crear filtros.
+
+Estudiantes, trabajadores y empresas.
+
+Google Drive
+
+Guardar documentos y compartir archivos por Internet.
+
+Estudiantes y empresas.
+
+Google Maps
+
+Buscar lugares, consultar direcciones y planificar recorridos.
+
+Viajeros y cualquier persona.
+
+Google Calendar
+
+Organizar fechas, actividades y poner avisos.
+
+Estudiantes y trabajadores.
+
+Google Sheets
+
+Crear tablas, hacer operaciones y controlar gastos.
+
+Empresas y particulares.
+
+Google Meet
+
+Realizar videollamadas y reuniones online.
+
+Profesores, alumnos y empresas.
 ##Vuelo y hotel
 El passaje del vuelo y hotel lo he buscado aquí: https://www.logitravel.com/
 <img width="1920" height="1080" alt="Captura desde 2026-11-12 12-11-01" src="https://github.com/user-attachments/assets/f5eddf77-078d-4549-8c0e-06cfd7ed13a5" />
