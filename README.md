@@ -7,20 +7,344 @@ Asignatura: SMX 0228 Aplicacions web
 Destino: Roma, Italia
 Presupuesto inicial: 1500€
 # Fase 1: El correo
-1. Herramientas de Google
+## 1. Herramientas de Google
 Google tiene diferentes aplicaciones que permiten organizar información, comunicarse y trabajar desde Internet.
-| Herramienta | Para qué sirve | Quién la utiliza |
+Eso pasa porque GitHub está mostrando el código como texto normal en vez de convertirlo en una tabla.
+
+| Herramienta     | Para qué sirve                                                 | Quién la utiliza                      |
+| --------------- | -------------------------------------------------------------- | ------------------------------------- |
+| Gmail           | Enviar y recibir correos, organizar mensajes y crear filtros.  | Estudiantes, trabajadores y empresas. |
+| Google Drive    | Guardar documentos y compartir archivos por Internet.          | Estudiantes y empresas.               |
+| Google Maps     | Buscar lugares, consultar direcciones y planificar recorridos. | Viajeros y cualquier persona.         |
+| Google Calendar | Organizar fechas, actividades y poner avisos.                  | Estudiantes y trabajadores.           |
+| Google Sheets   | Crear tablas, hacer operaciones y controlar gastos.            | Empresas y particulares.              |
+| Google Meet     | Realizar videollamadas y reuniones online.                     | Profesores, alumnos y empresas.       |
+## 2. Diferencias entre IMAP y POP3
+IMAP y POP3 son sistemas para recibir correos electrónicos.
+- **IMAP:** permite consultar los correos desde varios dispositivos y los mantiene sincronizados.
+- **POP3:** descarga los correos en un dispositivo y puede eliminarlos del servidor.
+- **Diferencia:** IMAP sincroniza los mensajes y POP3 los descarga.
+- **Puertos:** IMAP 993 y POP3 995.
+## 3. Institut etiqueta verde
+<img width="1440" height="745" alt="Captura de Pantalla 2026-11-29 a las 17 48 21" src="https://github.com/user-attachments/assets/838773f3-3962-4a4b-9555-b943a9fe4992" />
+
+## 4. Cinco filtros
+
+| # | Criterio | Acción |
 |---|---|---|
-| Gmail | Enviar y recibir correos, organizar mensajes y crear filtros. | Estudiantes, trabajadores y empresas. |
-| Google Drive | Guardar documentos y compartir archivos por Internet. | Estudiantes y empresas. |
-| Google Maps | Buscar lugares, consultar direcciones y planificar recorridos. | Viajeros y cualquier persona. |
-| Google Calendar | Organizar fechas, actividades y poner avisos. | Estudiantes y trabajadores. |
-| Google Sheets | Crear tablas, hacer operaciones y controlar gastos. | Empresas y particulares. |
-| Google Meet | Realizar videollamadas y reuniones online. | Profesores, alumnos y empresas. |
-##Vuelo y hotel
+| 1 | Contiene `puig` | Aplicar la etiqueta **institut** |
+| 2 | Contiene `publicitat` | Saltar Recibidos y categorizar como **Promociones** |
+| 3 | De `rusben@elpuig.xeill.net` | Marcar como **importante** |
+| 4 | De `caridadcastillo@elpuig.xeill.net` | Marcar como **importante** |
+| 5 | De `nirache@elpuig.xeill.net` | **Destacar** |
+
+Contiene Puig:
+<img width="1438" height="812" alt="Captura de Pantalla 2026-11-29 a las 18 28 58" src="https://github.com/user-attachments/assets/1fe065f2-06b1-41ec-b1e8-364124bad6fb" />
+Contiene Publicidad:
+<img width="1438" height="812" alt="Captura de Pantalla 2026-11-29 a las 18 31 20" src="https://github.com/user-attachments/assets/7ff4baab-4196-4f72-b3d5-ded8a900d102" />
+De rusben@elpuig.xeill.net:
+<img width="1438" height="812" alt="Captura de Pantalla 2026-11-29 a las 18 34 49" src="https://github.com/user-attachments/assets/6df09413-0497-4e84-bfe6-2345168a2fe1" />
+De caridadcastillo@elpuig.xeill.net:
+<img width="1438" height="812" alt="Captura de Pantalla 2026-11-29 a las 18 36 50" src="https://github.com/user-attachments/assets/f4ba6d8d-a1b7-4c0a-bdd3-8f648e9f408f" />
+De nirache@elpuig.xeill.net
+<img width="1438" height="812" alt="Captura de Pantalla 2026-11-29 a las 18 38 17" src="https://github.com/user-attachments/assets/86786a9a-87e8-4888-868a-986911c1eb0c" />
+
+## 5. Respuesta automática de vacaciones
+Mensaje: **"Estoy de vacaciones"**
+<img width="1438" height="812" alt="Captura de Pantalla 2026-11-29 a las 18 42 44" src="https://github.com/user-attachments/assets/e558f2b3-0399-4ae7-ab6f-e822146006ef" />
+Falta foto
+
+# Fase 2: Comprobar el acceso
+## 1. Comprobar el acceso IMAP
+Para comprobar el funcionamiento de IMAP, hay que entrar en la configuración de Gmail y revisar las opciones relacionadas con el acceso al correo.
+IMAP permite que los mensajes estén sincronizados entre diferentes dispositivos.
+En Gmail se puede consultar desde:
+**Configuración → Ver todos los ajustes → Reenvío y correo POP/IMAP.**
+En las versiones actuales de Gmail, IMAP está disponible automáticamente.
+<img width="1438" height="812" alt="Captura de Pantalla 2026-11-29 a las 18 49 20" src="https://github.com/user-attachments/assets/e15b0012-dee2-43d8-8531-531dcce582fd" />
+Parámetros de cada servicio (Gmail/Google Workspace):
+| Servicio | Servidor | Puerto | Seguridad | ¿Requiere autenticación? |
+|---|---|---|---|---|
+| IMAP (recibir) | `imap.gmail.com` | 993 | SSL/TLS | Sí (correo completo más contraseña o contraseña de aplicación). |
+| POP3 (recibir) | `pop.gmail.com` | 995 | SSL/TLS | Sí. |
+| SMTP (enviar) | `smtp.gmail.com` | 465 / 587 | SSL / STARTTLS | Sí. |
+
+## 2.3. Prueba entre dos cuentas 
+Para comprobar que el correo funciona correctamente, se pueden realizar pruebas entre dos cuentas diferentes.
+
+Las pruebas que se deben realizar son:
+
+Enviar un correo desde una cuenta a otra.
+
+Comprobar que el mensaje llega correctamente.
+
+Responder al correo recibido.
+
+Revisar que la respuesta aparece en la conversación.
+
+Comprobar si los filtros y las etiquetas funcionan.
+
+Pruebas:
+**Foto**
+Prueba de mi respuesta automática:
+**Foto**
+Al responder mi respuesta está en la misma conversación
+
+## 4. Original de un mensaje: SPF, DKIM y DMARC
+Son tres sistemas de seguridad que ayudan a comprobar que los correos electrónicos son auténticos.
+**Foto**
+| Sistema | Función |
+|---|---|
+| SPF | Comprueba si el servidor que envía el correo está autorizado para hacerlo. |
+| DKIM | Añade una firma digital para comprobar que el mensaje no ha sido modificado. |
+| DMARC | Utiliza los resultados de SPF y DKIM para comprobar la autenticidad del remitente y aplicar una política. |
+
+Para comprobarlos, hay que abrir un correo de Gmail, pulsar los tres puntos y seleccionar Mostrar original.
+
+Después aparecen los resultados de las comprobaciones.
+| Comprobación | Resultado |
+|---|---|
+| SPF | Pendiente de comprobar |
+| DKIM | Pendiente de comprobar |
+| DMARC | Pendiente de comprobar |
+
+## 5. Lista de comprobaciones del correo
+| Nº | Prueba | Resultado esperado |
+|---|---|---|
+| 1 | Crear la etiqueta VIAJE ROMA | La etiqueta aparece en Gmail. |
+| 2 | Configurar el primer filtro | Los correos se clasifican correctamente. |
+| 3 | Configurar el segundo filtro | Los mensajes se marcan como importantes. |
+| 4 | Configurar el tercer filtro | Se aplica la etiqueta correspondiente. |
+| 5 | Configurar el cuarto filtro | Los mensajes aparecen destacados. |
+| 6 | Configurar el quinto filtro | La publicidad se organiza automáticamente. |
+| 7 | Activar respuesta automática | Gmail muestra el aviso de vacaciones. |
+| 8 | Enviar un correo | El destinatario recibe el mensaje. |
+| 9 | Responder un correo | La respuesta llega correctamente. |
+| 10 | Comprobar IMAP | El acceso está disponible. |
+| 11 | Revisar SPF | Se muestra el resultado de la comprobación. |
+| 12 | Revisar DKIM y DMARC | Se muestran sus resultados. |
+
+**Foto**
+**Foto**
+**Foto**
+
+# Fase 3: El viaje
+## 1. Planificación de la ruta con Google Maps
+He elegido Roma, la capital de Italia, porque tiene muchos monumentos y lugares turísticos. El viaje durará siete días y visitaré la ciudad andando y en transporte público.
+
+| Día | Lugar y actividades | Transporte |
+|---|---|---|
+| Día 1 | Llegada a Roma, traslado al hotel y descanso. | Avión y transporte público. |
+| Día 2 | Visita al Coliseo, Foro Romano y Palatino. | A pie. |
+| Día 3 | Fontana di Trevi, Panteón y Piazza Navona. | A pie. |
+| Día 4 | Visita al Vaticano y la plaza de San Pedro. | Metro y a pie. |
+| Día 5 | Plaza de España y jardines de Villa Borghese. | Metro y a pie. |
+| Día 6 | Barrio de Trastevere y paseo por sus calles. | A pie. |
+| Día 7 | Últimas visitas, comida y regreso a casa. | Transporte público y avión. |
+
+**Coliseo Romano**
+**Foto**
+Es uno de los monumentos más conocidos de Roma. Antiguamente se utilizaba para espectáculos públicos.
+
+**Fontana di trevi**
+**Foto**
+Es una fuente muy famosa de la ciudad. Es uno de los lugares más visitados por los turistas
+
+**Ciudad del Vaticano**
+**Foto**
+Es un lugar muy importante por su historia, su arquitectura y la plaza de San Pedro.
+
+**Panteón de Roma**
+**Foto**
+Es un edificio histórico que destaca por su gran cúpula y su arquitectura.
+
+**Enlace al mapa de Google Maps:ABRIR MAPA DEL VIAJE A ROMAPendiente de crear el mapa y añadir el enlace.**
+
+## 2. Presupuesto en Google Sheets
+Para organizar los gastos del viaje he preparado un presupuesto inicial de 1.500 €.
+
+| Concepto | Importe |
+|---|---:|
+| Presupuesto inicial | 1.500 € |
+| Vuelo y hotel | 309 € |
+| Comida y compras | 200 € |
+| **Dinero restante** | **991 €** |
+
+
+## Vuelo y hotel
 El passaje del vuelo y hotel lo he buscado aquí: https://www.logitravel.com/
 <img width="1920" height="1080" alt="Captura desde 2026-11-12 12-11-01" src="https://github.com/user-attachments/assets/f5eddf77-078d-4549-8c0e-06cfd7ed13a5" />
 <img width="1920" height="1080" alt="Captura desde 2026-11-12 12-11-10" src="https://github.com/user-attachments/assets/fb806853-7e14-4186-baec-b488c9258ce6" />
 
-##Gasto de comida
-Como vamos a pasar 7 días, tenemos que hacer un presupuesto. Tengo 1.500 € y ya en el viaje y hotel he gastado 309 €, es decir, que me quedan 1.191 €. Cuando llegue, como aún será de noche, es mejor si descanso y ya iré el próximo día al supermercado que me quede más cercano, como el Carrefour Express (Via Solferino, 19). Compraría tres bolsas de arroz (5,25 €), luego una bandeja de panceta de cerdo (2,50 €), una bandeja de pechuga (4,50 €), una docena de huevos (3,50 €), pan (0,90 €), sal (0,50 €), atún en aceite de girasol (3,20 €), ensalada de bolsa (1,20 €), limones (2,50 €), dos zumos (2,40 €) y bebida (5 €). Aproximadamente son 31,50 €, pero yo apartaría 50 € porque en el camino puedo comprar helado y probar alguna cosa nueva. Además, el día antes de irme sí me gustaría comer en un restaurante espaguetis y pizza, y más o menos gastar otros 50 €. Sumando todo, me quedarían 1.091 €.
+**Fórmulas:**
+Para calcular automáticamente los gastos se pueden utilizar estas fórmulas:
+
+=SUMA(B2:B10) para sumar los precios.
+
+=SUMAR.SI(A2:A10;"Comida";B2:B10) para sumar los gastos de una categoría.
+
+=SI(B12<=1500;"Dentro del presupuesto";"Presupuesto superado") para comprobar si se supera el dinero disponible.
+
+**Enlaces a los documentos:**
+
+**Foto**
+
+
+
+## 3. Compartir los documentos con Google Drive
+
+Google Drive permite guardar documentos y decidir quién puede consultarlos o modificarlos.
+
+Para este trabajo utilizaré una carpeta llamada RA5 - Viaje a Roma, donde guardaré los documentos relacionados con el viaje.
+
+Los permisos disponibles son:
+
+| Permiso | Qué permite hacer |
+|---|---|
+| Lector | Consultar los documentos. |
+| Comentador | Consultar y añadir comentarios. |
+| Editor | Modificar el contenido. |
+
+**Diferencia entre compartir con cualquier persona y compartir con personas concretas**
+Cualquier persona con el enlace: permite acceder a los documentos a las personas que tengan el enlace, según los permisos establecidos.
+
+Personas concretas: solamente pueden acceder las cuentas de correo que hayan sido añadidas.
+
+Para los documentos del trabajo es preferible utilizar personas concretas, porque así se controla mejor quién puede consultar la información.
+
+**Captura de pantalla:**
+
+# 4. Crear un calendario en Google Calendar
+
+He preparado un calendario para organizar todas las actividades de mi viaje a Roma.
+
+El calendario se llamará:
+
+CALENDARIO_VIAJE_ROMA
+
+En él añadiré los eventos de cada día, indicando el lugar que visitaré y las actividades que realizaré.
+
+**Foto**
+
+| Día | Evento | Actividades |
+|---|---|---|
+| Día 1 | Llegada a Roma | Vuelo, traslado al alojamiento y descanso. |
+| Día 2 | Visita al Coliseo | Coliseo, Foro Romano y Palatino. |
+| Día 3 | Centro histórico | Fontana di Trevi, Panteón y Piazza Navona. |
+| Día 4 | Vaticano | Plaza de San Pedro y visita al Vaticano. |
+| Día 5 | Zonas turísticas | Plaza de España y Villa Borghese. |
+| Día 6 | Barrio de Trastevere | Pasear y conocer la gastronomía italiana. |
+| Día 7 | Regreso | Últimas actividades y vuelta a casa. |
+
+**Foto**
+
+**Eventos repetidos**
+
+He preparado un evento llamado "Llamada a casa" para recordar que tengo que comunicarme con mi familia durante el viaje.
+
+**Recordatorios**
+
+Se pueden añadir avisos antes de una actividad para no olvidar los horarios de las visitas o los desplazamientos.
+
+**Invitaciones**
+
+También es posible invitar a otras personas a determinados eventos. Así pueden consultar la información y confirmar si asistirán.
+
+**Capturas de pantalla:**
+
+Evento repetido: 
+
+Recordatorio: 
+
+Invitación: 
+
+## 6. Crear una lista de tareas en Google Tasks
+
+Para preparar el viaje también es importante tener una lista con las cosas que hay que hacer antes de salir.
+
+He preparado una lista llamada **PREPARATIVOS VIAJE A ROMA.**
+
+| Nº | Tarea |
+|---|---|
+| 1 | Comprobar la reserva del vuelo. |
+| 2 | Revisar la reserva del hotel. |
+| 3 | Preparar el documento de identidad y la documentación necesaria. |
+| 4 | Organizar la maleta. |
+| 5 | Consultar los horarios del transporte público. |
+| 6 | Preparar el presupuesto definitivo. |
+| 7 | Consultar las entradas de los monumentos. |
+| 8 | Revisar los horarios del vuelo de regreso. |
+
+**Foto**
+
+## 7. Compartir el calendario
+
+El calendario también se puede compartir con otras personas para que puedan consultar las actividades.
+
+Los permisos que se pueden utilizar son:
+
+| Permiso | Función |
+|---|---|
+| Ver solo disponibilidad | Permite consultar cuándo hay eventos ocupados. |
+| Ver todos los detalles | Permite consultar la información de los eventos. |
+| Modificar eventos | Permite realizar cambios en el calendario. |
+
+Compartir el calendario facilita la organización y permite que otras personas conozcan el itinerario del viaje.
+
+**Foto**
+
+## FASE 4. PERMISOS, SEGURIDAD Y COMPROBACIONES
+
+# 1. Revisar quién tiene acceso a los documentos
+
+Es importante comprobar los permisos de los archivos para evitar que personas desconocidas puedan acceder a ellos o modificarlos.
+
+He preparado esta tabla para organizar los accesos:
+
+| Recurso | Acceso | Permiso |
+|---|---|---|
+| Hoja del presupuesto | Profesor | Comentador |
+| Carpeta de Google Drive | Personas autorizadas | Según necesidad |
+| Calendario | Profesor | Ver todos los detalles |
+| Calendario | Compañero | Ver todos los detalles |
+| Mapa de Google Maps | Personas con el enlace | Solo lectura |
+
+## 2. Verificación en dos pasos
+
+La verificación en dos pasos es un sistema que aumenta la seguridad de las cuentas de Google.
+
+Consiste en utilizar dos formas de identificación para entrar en una cuenta.
+
+Por ejemplo:
+
+Introducir la contraseña.
+
+Confirmar el acceso mediante un segundo método, como una notificación en el móvil o una llave de seguridad.
+
+Esta función es recomendable porque dificulta que otras personas puedan acceder a una cuenta aunque conozcan la contraseña.
+
+Para comprobarla hay que entrar en:
+
+Cuenta de Google → Seguridad → Verificación en dos pasos.
+
+**Captura de pantalla:**
+
+## 3. Lista final de pruebas
+
+Esta tabla sirve para comprobar que todos los apartados del trabajo funcionan correctamente.
+
+| Nº | Prueba | Resultado esperado | Resultado obtenido |
+|---|---|---|---|
+| 1 | Abrir el mapa de Roma | Aparece la ruta del viaje. | Pendiente |
+| 2 | Consultar el presupuesto | Se muestran los gastos. | Pendiente |
+| 3 | Comprobar las fórmulas | Los cálculos son correctos. | Pendiente |
+| 4 | Abrir la carpeta de Drive | Se puede acceder a los documentos. | Pendiente |
+| 5 | Consultar el calendario | Aparecen los eventos del viaje. | Pendiente |
+| 6 | Comprobar los recordatorios | Se muestran los avisos configurados. | Pendiente |
+| 7 | Revisar las tareas | Aparecen las tareas creadas. | Pendiente |
+| 8 | Compartir el calendario | Las personas autorizadas pueden verlo. | Pendiente |
+| 9 | Revisar los permisos de Drive | Cada persona tiene el permiso correcto. | Pendiente |
+| 10 | Comprobar la verificación en dos pasos | Se muestra su estado en la cuenta. | Pendiente |
+| 11 | Comprobar la etiqueta de Gmail | Aparece correctamente. | Pendiente |
+| 12 | Revisar los filtros | Los mensajes se organizan automáticamente. | Pendiente |
+
