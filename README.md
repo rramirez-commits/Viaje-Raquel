@@ -1,11 +1,17 @@
 # Viaje-Raquel
 Voy a organizar mi viaje a Roma.
 ## P5.1 Viaje a Roma
+
 Nombre: Raquel Ramirez Chavez
+
 Gmail: rramirez@elpuig.xeill.net
+
 Asignatura: SMX 0228 Aplicacions web
+
 Destino: Roma, Italia
+
 Presupuesto inicial: 1500€
+
 # Fase 1: El correo
 ## 1. Herramientas de Google
 Google tiene diferentes aplicaciones que permiten organizar información, comunicarse y trabajar desde Internet.
