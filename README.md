@@ -90,12 +90,12 @@ Revisar que la respuesta aparece en la conversación.
 
 Comprobar si los filtros y las etiquetas funcionan.
 
-Pruebas:
+**Pruebas:**
 <img width="1440" height="781" alt="Captura de Pantalla 2026-11-30 a las 14 59 43" src="https://github.com/user-attachments/assets/a9a44ea0-1b40-415a-8876-f7a11385e771" />
 Prueba de mi respuesta automática:
 <img width="1920" height="1080" alt="Captura de pantalla 2026-11-29 213427 (1)" src="https://github.com/user-attachments/assets/912772d2-e2cf-495e-80fe-a904745c661d" />
 
-Respuesta automatica:
+**Respuesta automatica:**
 <img width="1440" height="781" alt="Captura de Pantalla 2026-11-30 a las 15 10 53" src="https://github.com/user-attachments/assets/8886f039-93ad-48ff-a30f-d2333778e193" />
 
 <img width="1440" height="803" alt="Captura de Pantalla 2026-11-30 a las 21 59 03" src="https://github.com/user-attachments/assets/e41129f5-066b-4a55-83b8-57c242b09c08" />
@@ -146,7 +146,8 @@ Correo caridadcastillo@elpuig.xeill.net:
 
 # Fase 3: El viaje
 ## 1. Planificación de la ruta con Google Maps
-https://maps.app.goo.gl/HmaWjUyQZEjwnQ4e8
+[**Mapa del viaje**
+](https://maps.app.goo.gl/HmaWjUyQZEjwnQ4e8)
 
 He elegido Roma, la capital de Italia, porque tiene muchos monumentos y lugares turísticos. El viaje durará siete días y visitaré la ciudad andando y en transporte público.
 
@@ -219,7 +220,7 @@ Para calcular automáticamente los gastos se pueden utilizar estas fórmulas:
 
 =SI(B12<=1500;"Dentro del presupuesto";"Presupuesto superado") para comprobar si se supera el dinero disponible.
 
-https://docs.google.com/spreadsheets/d/1CzTy910e-fsIUFsoelMJD8f03vg_NMhnUoqCGJVgzWQ/edit?usp=sharing
+[**Hoja de cálculo**](https://docs.google.com/spreadsheets/d/1CzTy910e-fsIUFsoelMJD8f03vg_NMhnUoqCGJVgzWQ/edit?usp=sharing)
 
 <img width="1440" height="416" alt="Captura de Pantalla 2026-11-30 a las 20 14 49" src="https://github.com/user-attachments/assets/d7b3ec84-7bf4-489f-86a0-9de55174e186" />
 
