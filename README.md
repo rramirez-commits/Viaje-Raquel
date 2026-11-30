@@ -226,7 +226,7 @@ Para calcular automáticamente los gastos se pueden utilizar estas fórmulas:
 <img width="1440" height="416" alt="Captura de Pantalla 2026-11-30 a las 20 14 49" src="https://github.com/user-attachments/assets/d7b3ec84-7bf4-489f-86a0-9de55174e186" />
 
 
-# 3. Compartir los documentos con Google Drive
+## 3. Compartir los documentos con Google Drive
 
 Google Drive permite guardar documentos y decidir quién puede consultarlos o modificarlos.
 
@@ -250,7 +250,7 @@ Para los documentos del trabajo es preferible utilizar personas concretas, porqu
 Permisos:
 <img width="1440" height="676" alt="Captura de Pantalla 2026-11-30 a las 20 33 23" src="https://github.com/user-attachments/assets/6bce20d4-532e-4450-bbd5-448b285f4e2c" />
 
-# 4. Crear un calendario en Google Calendar
+## 4. Crear un calendario en Google Calendar
 
 He preparado un calendario para organizar todas las actividades de mi viaje a Roma.
 
