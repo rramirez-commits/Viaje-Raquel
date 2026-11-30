@@ -15,16 +15,16 @@ Presupuesto inicial: 1500€
 # Fase 1: El correo
 ## 1. Herramientas de Google
 Google tiene diferentes aplicaciones que permiten organizar información, comunicarse y trabajar desde Internet.
-Eso pasa porque GitHub está mostrando el código como texto normal en vez de convertirlo en una tabla.
 
-| Herramienta     | Para qué sirve                                                 | Quién la utiliza                      |
-| --------------- | -------------------------------------------------------------- | ------------------------------------- |
-| Gmail           | Enviar y recibir correos, organizar mensajes y crear filtros.  | Estudiantes, trabajadores y empresas. |
-| Google Drive    | Guardar documentos y compartir archivos por Internet.          | Estudiantes y empresas.               |
-| Google Maps     | Buscar lugares, consultar direcciones y planificar recorridos. | Viajeros y cualquier persona.         |
-| Google Calendar | Organizar fechas, actividades y poner avisos.                  | Estudiantes y trabajadores.           |
-| Google Sheets   | Crear tablas, hacer operaciones y controlar gastos.            | Empresas y particulares.              |
-| Google Meet     | Realizar videollamadas y reuniones online.                     | Profesores, alumnos y empresas.       |
+| Herramienta | Para qué sirve | Quién la utiliza |
+|---|---|---|
+| Gmail | Enviar y recibir correos electrónicos. | Estudiantes y trabajadores. |
+| Google Drive | Guardar y compartir archivos. | Estudiantes y empresas. |
+| Google Maps | Buscar lugares y planificar rutas. | Viajeros y particulares. |
+| Google Calendar | Organizar fechas y actividades. | Estudiantes y trabajadores. |
+| Google Sheets | Crear tablas y controlar gastos. | Empresas y particulares. |
+| Google Meet | Realizar videollamadas. | Profesores, alumnos y empresas. |
+
 ## 2. Diferencias entre IMAP y POP3
 IMAP y POP3 son sistemas para recibir correos electrónicos.
 - **IMAP:** permite consultar los correos desde varios dispositivos y los mantiene sincronizados.
