@@ -98,7 +98,8 @@ Prueba de mi respuesta automática:
 Respuesta automatica:
 <img width="1440" height="781" alt="Captura de Pantalla 2026-11-30 a las 15 10 53" src="https://github.com/user-attachments/assets/8886f039-93ad-48ff-a30f-d2333778e193" />
 
-**Foto**
+<img width="1440" height="803" alt="Captura de Pantalla 2026-11-30 a las 21 59 03" src="https://github.com/user-attachments/assets/e41129f5-066b-4a55-83b8-57c242b09c08" />
+
 
 ## 4. Original de un mensaje: SPF, DKIM y DMARC
 Son tres sistemas de seguridad que ayudan a comprobar que los correos electrónicos son auténticos.
@@ -114,12 +115,6 @@ Son tres sistemas de seguridad que ayudan a comprobar que los correos electróni
 
 El correo lo envía Moodle mediante Amazon SES. SPF y DKIM utilizan el dominio de Amazon (`amazonses.com`), pero el remitente es `noreply@newmoodle.elpuig.xeill.net`. Como los dominios no coinciden, DMARC falla, aunque el correo llega igualmente.
 
-Después aparecen los resultados de las comprobaciones.
-| Comprobación | Resultado |
-|---|---|
-| SPF | Pendiente de comprobar |
-| DKIM | Pendiente de comprobar |
-| DMARC | Pendiente de comprobar |
 
 ## 5. Lista de comprobaciones del correo
 | Nº | Prueba | Resultado esperado |
@@ -137,10 +132,17 @@ Después aparecen los resultados de las comprobaciones.
 | 11 | Revisar SPF | Se muestra el resultado de la comprobación. |
 | 12 | Revisar DKIM y DMARC | Se muestran sus resultados. |
 
+Correo nirache@elpuig.xeill.net:
 <img width="1440" height="781" alt="Captura de Pantalla 2026-11-30 a las 15 10 53" src="https://github.com/user-attachments/assets/528fc63b-7e55-4796-ac32-953d093f5d3e" />
 
-**Foto**
-**Foto**
+Correo rusben@elpuig.xeill.net:
+<img width="1440" height="803" alt="Captura de Pantalla 2026-11-30 a las 22 02 32" src="https://github.com/user-attachments/assets/e8f8dbdb-5e38-441a-b3c4-a85f2110f851" />
+
+
+Correo caridadcastillo@elpuig.xeill.net:
+<img width="1440" height="803" alt="Captura de Pantalla 2026-11-30 a las 22 07 32" src="https://github.com/user-attachments/assets/e72c3591-dbac-452e-ae17-6ef094aaee73" />
+
+
 
 # Fase 3: El viaje
 ## 1. Planificación de la ruta con Google Maps
@@ -158,26 +160,42 @@ He elegido Roma, la capital de Italia, porque tiene muchos monumentos y lugares 
 | Día 6 | Barrio de Trastevere y paseo por sus calles. | A pie. |
 | Día 7 | Últimas visitas, comida y regreso a casa. | Transporte público y avión. |
 
-**Coliseo Romano**
-**Foto**
-Es uno de los monumentos más conocidos de Roma. Antiguamente se utilizaba para espectáculos públicos.
+**Hotel**
+<img width="1440" height="803" alt="Captura de Pantalla 2026-11-30 a las 22 10 44" src="https://github.com/user-attachments/assets/06e3c23b-02ed-43b7-a31f-208e9d644b57" />
 
-**Fontana di trevi**
-**Foto**
-Es una fuente muy famosa de la ciudad. Es uno de los lugares más visitados por los turistas
+
+**Coliseo Romano y Foro Romano**
+<img width="1440" height="803" alt="Captura de Pantalla 2026-11-30 a las 22 15 45" src="https://github.com/user-attachments/assets/bcd80ba6-407e-4502-a4ea-2a79b5d7c3f0" />
+
+
+**Centro histórico**
+<img width="1440" height="803" alt="Captura de Pantalla 2026-11-30 a las 22 17 02" src="https://github.com/user-attachments/assets/265b4660-25af-4610-8beb-4411957bf70d" />
+
 
 **Ciudad del Vaticano**
-**Foto**
-Es un lugar muy importante por su historia, su arquitectura y la plaza de San Pedro.
+<img width="1440" height="803" alt="Captura de Pantalla 2026-11-30 a las 22 18 50" src="https://github.com/user-attachments/assets/8839c0de-3815-4c3c-b8ff-cbaa1c1ae5db" />
 
-**Panteón de Roma**
-**Foto**
-Es un edificio histórico que destaca por su gran cúpula y su arquitectura.
+
+
+**Plaza de España y Villa Borghese**
+<img width="1440" height="803" alt="Captura de Pantalla 2026-11-30 a las 22 22 30" src="https://github.com/user-attachments/assets/d64419b3-7c62-4e74-8a79-ab6cec4626ab" />
+
+
+**Trastevere**
+<img width="1440" height="803" alt="Captura de Pantalla 2026-11-30 a las 22 23 31" src="https://github.com/user-attachments/assets/5d0cd74a-9d4d-4f9a-b48c-45357352cb6b" />
+
+
+**Regreso**
+<img width="1440" height="803" alt="Captura de Pantalla 2026-11-30 a las 22 24 34" src="https://github.com/user-attachments/assets/a2a881b1-27ed-432a-83d6-951cc17cf160" />
+
 
 **Enlace al mapa de Google Maps:ABRIR MAPA DEL VIAJE A ROMAPendiente de crear el mapa y añadir el enlace.**
 
 ## 2. Presupuesto en Google Sheets
 Para organizar los gastos del viaje he preparado un presupuesto inicial de 1.500 €.
+
+[**Carpeta Drive**
+](https://drive.google.com/drive/folders/1gvgawgLxUOvMYRBwfINQaVvgY3kJo7nL?usp=sharing)
 
 | Concepto | Importe |
 |---|---:|
@@ -245,17 +263,17 @@ En él añadiré los eventos de cada día, indicando el lugar que visitaré y la
 
 | Día | Evento | Actividades |
 |---|---|---|
-| Día 1 | Llegada a Roma | Vuelo, traslado al alojamiento y descanso. |
-| Día 2 | Visita al Coliseo | Coliseo, Foro Romano y Palatino. |
-| Día 3 | Centro histórico | Fontana di Trevi, Panteón y Piazza Navona. |
-| Día 4 | Vaticano | Plaza de San Pedro y visita al Vaticano. |
-| Día 5 | Zonas turísticas | Plaza de España y Villa Borghese. |
-| Día 6 | Barrio de Trastevere | Pasear y conocer la gastronomía italiana. |
-| Día 7 | Regreso | Últimas actividades y vuelta a casa. |
+| 23/11/26 | Llegada a Roma | Vuelo, traslado al alojamiento y descanso. |
+| 24/11/26 | Visita al Coliseo | Coliseo, Foro Romano y Palatino. |
+| 25/11/26 | Centro histórico | Fontana di Trevi, Panteón y Piazza Navona. |
+| 26/11/26 | Vaticano | Plaza de San Pedro y visita al Vaticano. |
+| 27/11/26 | Zonas turísticas | Plaza de España y Villa Borghese. |
+| 28/11/26 | Barrio de Trastevere | Pasear y conocer la gastronomía italiana. |
+| 29/11/26 | Regreso | Últimas actividades y vuelta a casa. |
 
 <img width="1440" height="803" alt="Captura de Pantalla 2026-11-30 a las 20 52 32" src="https://github.com/user-attachments/assets/4090fcc8-0a56-45db-a4d8-89c3530d4cc2" />
 
-Llamada a casa:
+**Evento repetido**
 <img width="1440" height="803" alt="Captura de Pantalla 2026-11-30 a las 21 00 39" src="https://github.com/user-attachments/assets/cc34b8ec-e36a-49cc-9238-6085273e8b5e" />
 
 He preparado un evento llamado "Llamada a casa" para recordar que tengo que comunicarme con mi familia durante el viaje.
@@ -314,9 +332,9 @@ La invitacion de nirache@elpuig.xeill.net:
 Puede ver mi calendario nirache@elpuig.xeill.net:<img width="1440" height="803" alt="Captura de Pantalla 2026-11-30 a las 21 28 57" src="https://github.com/user-attachments/assets/a2345cad-4d87-4cb5-846a-eec0bd0e84e9" />
 
 
-## FASE 4. PERMISOS, SEGURIDAD Y COMPROBACIONES
+# FASE 4. PERMISOS, SEGURIDAD Y COMPROBACIONES
 
-# 1. Revisar quién tiene acceso a los documentos
+## 1. Revisar quién tiene acceso a los documentos
 
 Es importante comprobar los permisos de los archivos para evitar que personas desconocidas puedan acceder a ellos o modificarlos.
 
