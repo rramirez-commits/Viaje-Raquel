@@ -146,8 +146,8 @@ Correo caridadcastillo@elpuig.xeill.net:
 
 # Fase 3: El viaje
 ## 1. Planificación de la ruta con Google Maps
-[**Mapa del viaje**
-](https://maps.app.goo.gl/HmaWjUyQZEjwnQ4e8)
+[**Mapa del viaje**](https://www.google.com/maps/d/u/0/edit?mid=1CxaBB9wlfqbF6sXGlk3LpXyzZ3egA-Q&usp=sharing)
+
 
 He elegido Roma, la capital de Italia, porque tiene muchos monumentos y lugares turísticos. El viaje durará siete días y visitaré la ciudad andando y en transporte público.
 
