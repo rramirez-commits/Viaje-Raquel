@@ -198,13 +198,14 @@ Para organizar los gastos del viaje he preparado un presupuesto inicial de 1.500
 [**Carpeta Drive**
 ](https://drive.google.com/drive/folders/1gvgawgLxUOvMYRBwfINQaVvgY3kJo7nL?usp=sharing)
 
-| Concepto | Importe |
-|---|---:|
+| Concepto          | Importe |
+|-------------------|---------|
 | Presupuesto inicial | 1.500 € |
-| Vuelo y hotel | 309 € |
-| Comida y compras | 200 € |
-| **Dinero restante** | **991 €** |
-
+| Transporte        | 150€ |
+| Alojamiento       | 159€ |
+| Comida            | 200 € |
+| **Total de gastos** | 509€ |
+| **Dinero restante** | 991€ |
 
 ## Vuelo y hotel
 El passaje del vuelo y hotel lo he buscado aquí: https://www.logitravel.com/
@@ -225,7 +226,7 @@ Para calcular automáticamente los gastos se pueden utilizar estas fórmulas:
 <img width="1440" height="416" alt="Captura de Pantalla 2026-11-30 a las 20 14 49" src="https://github.com/user-attachments/assets/d7b3ec84-7bf4-489f-86a0-9de55174e186" />
 
 
-## 3. Compartir los documentos con Google Drive
+# 3. Compartir los documentos con Google Drive
 
 Google Drive permite guardar documentos y decidir quién puede consultarlos o modificarlos.
 
