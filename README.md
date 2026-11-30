@@ -386,16 +386,16 @@ Esta tabla sirve para comprobar que todos los apartados del trabajo funcionan co
 
 | Nº | Prueba | Resultado esperado | Resultado obtenido |
 |---|---|---|---|
-| 1 | Abrir el mapa de Roma | Aparece la ruta del viaje. | Pendiente |
-| 2 | Consultar el presupuesto | Se muestran los gastos. | Pendiente |
-| 3 | Comprobar las fórmulas | Los cálculos son correctos. | Pendiente |
-| 4 | Abrir la carpeta de Drive | Se puede acceder a los documentos. | Pendiente |
-| 5 | Consultar el calendario | Aparecen los eventos del viaje. | Pendiente |
-| 6 | Comprobar los recordatorios | Se muestran los avisos configurados. | Pendiente |
-| 7 | Revisar las tareas | Aparecen las tareas creadas. | Pendiente |
-| 8 | Compartir el calendario | Las personas autorizadas pueden verlo. | Pendiente |
-| 9 | Revisar los permisos de Drive | Cada persona tiene el permiso correcto. | Pendiente |
-| 10 | Comprobar la verificación en dos pasos | Se muestra su estado en la cuenta. | Pendiente |
-| 11 | Comprobar la etiqueta de Gmail | Aparece correctamente. | Pendiente |
-| 12 | Revisar los filtros | Los mensajes se organizan automáticamente. | Pendiente |
+| 1 | Abrir el mapa de Roma | Aparece la ruta del viaje. | Funciona |
+| 2 | Consultar el presupuesto | Se muestran los gastos. | Funciona |
+| 3 | Comprobar las fórmulas | Los cálculos son correctos. | Funciona |
+| 4 | Abrir la carpeta de Drive | Se puede acceder a los documentos. | Funciona |
+| 5 | Consultar el calendario | Aparecen los eventos del viaje. | Funciona |
+| 6 | Comprobar los recordatorios | Se muestran los avisos configurados. | Funciona |
+| 7 | Revisar las tareas | Aparecen las tareas creadas. | Funciona |
+| 8 | Compartir el calendario | Las personas autorizadas pueden verlo. | Funciona |
+| 9 | Revisar los permisos de Drive | Cada persona tiene el permiso correcto. | Funciona |
+| 10 | Comprobar la verificación en dos pasos | Se muestra su estado en la cuenta. | Funciona |
+| 11 | Comprobar la etiqueta de Gmail | Aparece correctamente. | Funciona |
+| 12 | Revisar los filtros | Los mensajes se organizan automáticamente. | Funciona |
 
