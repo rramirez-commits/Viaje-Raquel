@@ -58,7 +58,7 @@ De nirache@elpuig.xeill.net
 ## 5. Respuesta automática de vacaciones
 Mensaje: **"Estoy de vacaciones"**
 <img width="1438" height="812" alt="Captura de Pantalla 2026-11-29 a las 18 42 44" src="https://github.com/user-attachments/assets/e558f2b3-0399-4ae7-ab6f-e822146006ef" />
-Falta foto
+<img width="1440" height="781" alt="Captura de Pantalla 2026-11-30 a las 15 04 09" src="https://github.com/user-attachments/assets/66068850-b454-43e0-bdec-0145ab91a6ca" />
 
 # Fase 2: Comprobar el acceso
 ## 1. Comprobar el acceso IMAP
@@ -91,21 +91,28 @@ Revisar que la respuesta aparece en la conversación.
 Comprobar si los filtros y las etiquetas funcionan.
 
 Pruebas:
-**Foto**
+<img width="1440" height="781" alt="Captura de Pantalla 2026-11-30 a las 14 59 43" src="https://github.com/user-attachments/assets/a9a44ea0-1b40-415a-8876-f7a11385e771" />
 Prueba de mi respuesta automática:
-**Foto**
+<img width="1920" height="1080" alt="Captura de pantalla 2026-11-29 213427 (1)" src="https://github.com/user-attachments/assets/912772d2-e2cf-495e-80fe-a904745c661d" />
+
 Al responder mi respuesta está en la misma conversación
+<img width="1440" height="781" alt="Captura de Pantalla 2026-11-30 a las 15 10 53" src="https://github.com/user-attachments/assets/8886f039-93ad-48ff-a30f-d2333778e193" />
+
+**Foto**
 
 ## 4. Original de un mensaje: SPF, DKIM y DMARC
 Son tres sistemas de seguridad que ayudan a comprobar que los correos electrónicos son auténticos.
-**Foto**
-| Sistema | Función |
-|---|---|
-| SPF | Comprueba si el servidor que envía el correo está autorizado para hacerlo. |
-| DKIM | Añade una firma digital para comprobar que el mensaje no ha sido modificado. |
-| DMARC | Utiliza los resultados de SPF y DKIM para comprobar la autenticidad del remitente y aplicar una política. |
+<img width="1440" height="502" alt="Captura de Pantalla 2026-11-30 a las 15 24 12" src="https://github.com/user-attachments/assets/1a0126a6-93ec-4b09-96cb-52fd76359f16" />
 
-Para comprobarlos, hay que abrir un correo de Gmail, pulsar los tres puntos y seleccionar Mostrar original.
+| Sistema | Función |  
+|---|---|
+| SPF | PASS con la IP 54.240.4.4 |
+| DKIM | PASS con el dominio amazonses.com |
+| DMARC | FAIL |
+
+**¿Por qué falla DMARC si SPF y DKIM pasan?**
+
+El correo lo envía Moodle mediante Amazon SES. SPF y DKIM utilizan el dominio de Amazon (`amazonses.com`), pero el remitente es `noreply@newmoodle.elpuig.xeill.net`. Como los dominios no coinciden, DMARC falla, aunque el correo llega igualmente.
 
 Después aparecen los resultados de las comprobaciones.
 | Comprobación | Resultado |
@@ -117,12 +124,12 @@ Después aparecen los resultados de las comprobaciones.
 ## 5. Lista de comprobaciones del correo
 | Nº | Prueba | Resultado esperado |
 |---|---|---|
-| 1 | Crear la etiqueta VIAJE ROMA | La etiqueta aparece en Gmail. |
-| 2 | Configurar el primer filtro | Los correos se clasifican correctamente. |
-| 3 | Configurar el segundo filtro | Los mensajes se marcan como importantes. |
-| 4 | Configurar el tercer filtro | Se aplica la etiqueta correspondiente. |
-| 5 | Configurar el cuarto filtro | Los mensajes aparecen destacados. |
-| 6 | Configurar el quinto filtro | La publicidad se organiza automáticamente. |
+| 1 | Crear la etiqueta Institut | La etiqueta aparece en Gmail. |
+| 2 | Configurar el primer filtro puig | Los correos se clasifican correctamente. |
+| 3 | Configurar el segundo filtro contiene publicidad | Los mensajes se marcan con la etiqueta. |
+| 4 | Configurar el tercer filtro un correo de rusben@elpuig.xeill.net | Se aplica la etiqueta correspondiente. |
+| 5 | Configurar el cuarto filtro un correo de caridadcastillo@elpuig.xeill.net | Los mensajes aparecen destacados. |
+| 6 | Configurar el quinto filtro un correo de nirache@elpuig.xeill.net | La publicidad se organiza automáticamente. |
 | 7 | Activar respuesta automática | Gmail muestra el aviso de vacaciones. |
 | 8 | Enviar un correo | El destinatario recibe el mensaje. |
 | 9 | Responder un correo | La respuesta llega correctamente. |
@@ -130,12 +137,15 @@ Después aparecen los resultados de las comprobaciones.
 | 11 | Revisar SPF | Se muestra el resultado de la comprobación. |
 | 12 | Revisar DKIM y DMARC | Se muestran sus resultados. |
 
-**Foto**
+<img width="1440" height="781" alt="Captura de Pantalla 2026-11-30 a las 15 10 53" src="https://github.com/user-attachments/assets/528fc63b-7e55-4796-ac32-953d093f5d3e" />
+
 **Foto**
 **Foto**
 
 # Fase 3: El viaje
 ## 1. Planificación de la ruta con Google Maps
+https://maps.app.goo.gl/HmaWjUyQZEjwnQ4e8
+
 He elegido Roma, la capital de Italia, porque tiene muchos monumentos y lugares turísticos. El viaje durará siete días y visitaré la ciudad andando y en transporte público.
 
 | Día | Lugar y actividades | Transporte |
