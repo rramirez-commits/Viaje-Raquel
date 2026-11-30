@@ -95,7 +95,7 @@ Pruebas:
 Prueba de mi respuesta automática:
 <img width="1920" height="1080" alt="Captura de pantalla 2026-11-29 213427 (1)" src="https://github.com/user-attachments/assets/912772d2-e2cf-495e-80fe-a904745c661d" />
 
-Al responder mi respuesta está en la misma conversación
+Respuesta automatica:
 <img width="1440" height="781" alt="Captura de Pantalla 2026-11-30 a las 15 10 53" src="https://github.com/user-attachments/assets/8886f039-93ad-48ff-a30f-d2333778e193" />
 
 **Foto**
@@ -201,10 +201,9 @@ Para calcular automáticamente los gastos se pueden utilizar estas fórmulas:
 
 =SI(B12<=1500;"Dentro del presupuesto";"Presupuesto superado") para comprobar si se supera el dinero disponible.
 
-**Enlaces a los documentos:**
+https://docs.google.com/spreadsheets/d/1CzTy910e-fsIUFsoelMJD8f03vg_NMhnUoqCGJVgzWQ/edit?usp=sharing
 
-**Foto**
-
+<img width="1440" height="416" alt="Captura de Pantalla 2026-11-30 a las 20 14 49" src="https://github.com/user-attachments/assets/d7b3ec84-7bf4-489f-86a0-9de55174e186" />
 
 
 ## 3. Compartir los documentos con Google Drive
@@ -228,7 +227,8 @@ Personas concretas: solamente pueden acceder las cuentas de correo que hayan sid
 
 Para los documentos del trabajo es preferible utilizar personas concretas, porque así se controla mejor quién puede consultar la información.
 
-**Captura de pantalla:**
+Permisos:
+<img width="1440" height="676" alt="Captura de Pantalla 2026-11-30 a las 20 33 23" src="https://github.com/user-attachments/assets/6bce20d4-532e-4450-bbd5-448b285f4e2c" />
 
 # 4. Crear un calendario en Google Calendar
 
@@ -236,11 +236,12 @@ He preparado un calendario para organizar todas las actividades de mi viaje a Ro
 
 El calendario se llamará:
 
-CALENDARIO_VIAJE_ROMA
+CALENDARI_RAQUEL_RAMIREZ_CHAVEZ
 
 En él añadiré los eventos de cada día, indicando el lugar que visitaré y las actividades que realizaré.
 
-**Foto**
+<img width="814" height="613" alt="Captura de Pantalla 2026-11-30 a las 20 50 44" src="https://github.com/user-attachments/assets/42ddc3ef-4e72-4d84-8384-7eeec4e2683b" />
+
 
 | Día | Evento | Actividades |
 |---|---|---|
@@ -252,27 +253,23 @@ En él añadiré los eventos de cada día, indicando el lugar que visitaré y la
 | Día 6 | Barrio de Trastevere | Pasear y conocer la gastronomía italiana. |
 | Día 7 | Regreso | Últimas actividades y vuelta a casa. |
 
-**Foto**
+<img width="1440" height="803" alt="Captura de Pantalla 2026-11-30 a las 20 52 32" src="https://github.com/user-attachments/assets/4090fcc8-0a56-45db-a4d8-89c3530d4cc2" />
 
-**Eventos repetidos**
+Llamada a casa:
+<img width="1440" height="803" alt="Captura de Pantalla 2026-11-30 a las 21 00 39" src="https://github.com/user-attachments/assets/cc34b8ec-e36a-49cc-9238-6085273e8b5e" />
 
 He preparado un evento llamado "Llamada a casa" para recordar que tengo que comunicarme con mi familia durante el viaje.
 
 **Recordatorios**
+<img width="1440" height="803" alt="Captura de Pantalla 2026-11-30 a las 21 05 59" src="https://github.com/user-attachments/assets/13ca210a-02c2-411a-9d2f-1156ed25245d" />
 
 Se pueden añadir avisos antes de una actividad para no olvidar los horarios de las visitas o los desplazamientos.
 
 **Invitaciones**
+<img width="1440" height="803" alt="Captura de Pantalla 2026-11-30 a las 21 09 00" src="https://github.com/user-attachments/assets/990c7dd5-7099-41a3-be6b-473a653c0896" />
 
-También es posible invitar a otras personas a determinados eventos. Así pueden consultar la información y confirmar si asistirán.
 
-**Capturas de pantalla:**
-
-Evento repetido: 
-
-Recordatorio: 
-
-Invitación: 
+También es posible invitar a otras personas a determinados eventos. Así pueden consultar la información y confirmar si asistirán. Yo he invitado a nirache@elpuig.xeill.net.
 
 ## 6. Crear una lista de tareas en Google Tasks
 
@@ -291,7 +288,7 @@ He preparado una lista llamada **PREPARATIVOS VIAJE A ROMA.**
 | 7 | Consultar las entradas de los monumentos. |
 | 8 | Revisar los horarios del vuelo de regreso. |
 
-**Foto**
+<img width="1440" height="803" alt="Captura de Pantalla 2026-11-30 a las 21 23 35" src="https://github.com/user-attachments/assets/a3b96e55-dfea-44b0-8db7-a7c7ba8d0078" />
 
 ## 7. Compartir el calendario
 
@@ -305,9 +302,17 @@ Los permisos que se pueden utilizar son:
 | Ver todos los detalles | Permite consultar la información de los eventos. |
 | Modificar eventos | Permite realizar cambios en el calendario. |
 
-Compartir el calendario facilita la organización y permite que otras personas conozcan el itinerario del viaje.
+Compartir el calendario facilita la organización y permite que otras personas conozcan el itinerario del viaje. Lo he compartido con nirache@elpuig.xeill.net y rusben@elpuig.xeill.net
 
-**Foto**
+<img width="1440" height="803" alt="Captura de Pantalla 2026-11-30 a las 21 25 25" src="https://github.com/user-attachments/assets/2e8dd285-0fa0-4eb7-8793-aaf2770debe3" />
+
+La invitacion de nirache@elpuig.xeill.net:
+<img width="1440" height="803" alt="Captura de Pantalla 2026-11-30 a las 21 27 32" src="https://github.com/user-attachments/assets/d8933211-2ab4-4152-a243-b21f3d54c29d" />
+
+
+
+Puede ver mi calendario nirache@elpuig.xeill.net:<img width="1440" height="803" alt="Captura de Pantalla 2026-11-30 a las 21 28 57" src="https://github.com/user-attachments/assets/a2345cad-4d87-4cb5-846a-eec0bd0e84e9" />
+
 
 ## FASE 4. PERMISOS, SEGURIDAD Y COMPROBACIONES
 
@@ -325,15 +330,21 @@ He preparado esta tabla para organizar los accesos:
 | Calendario | Compañero | Ver todos los detalles |
 | Mapa de Google Maps | Personas con el enlace | Solo lectura |
 
+Google Drive permisos:
+<img width="1440" height="803" alt="Captura de Pantalla 2026-11-30 a las 21 34 27" src="https://github.com/user-attachments/assets/d227798e-e3f6-41d4-88f8-a588ff7181fc" />
+
+
 ## 2. Verificación en dos pasos
 
 La verificación en dos pasos es un sistema que aumenta la seguridad de las cuentas de Google.
 
 Consiste en utilizar dos formas de identificación para entrar en una cuenta.
+<img width="1440" height="803" alt="Captura de Pantalla 2026-11-30 a las 21 37 27" src="https://github.com/user-attachments/assets/fa675094-15ba-441d-aaab-73bb57aa51e0" />
 
-Por ejemplo:
 
 Introducir la contraseña.
+<img width="1440" height="803" alt="Captura de Pantalla 2026-11-30 a las 21 38 20" src="https://github.com/user-attachments/assets/66fd182c-8dfc-48c7-9aa1-b24982bfea6a" />
+
 
 Confirmar el acceso mediante un segundo método, como una notificación en el móvil o una llave de seguridad.
 
@@ -343,7 +354,11 @@ Para comprobarla hay que entrar en:
 
 Cuenta de Google → Seguridad → Verificación en dos pasos.
 
-**Captura de pantalla:**
+<img width="1440" height="803" alt="Captura de Pantalla 2026-11-30 a las 21 39 08" src="https://github.com/user-attachments/assets/8dcc8ac4-8624-4ee9-90e0-38f7dc5b3377" />
+
+Activar la verificación:
+<img width="1440" height="803" alt="Captura de Pantalla 2026-11-30 a las 21 40 19" src="https://github.com/user-attachments/assets/a37dbe8f-013d-4504-82a0-110b2703bc50" />
+
 
 ## 3. Lista final de pruebas
 
